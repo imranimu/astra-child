@@ -251,3 +251,15 @@ add_action('template_redirect', function () {
     wp_safe_redirect(get_permalink($page_id), 301);
     exit;
 });
+
+// Promo Top Bar shortcode
+$aauto_promo_top_bar_file = get_stylesheet_directory() . '/inc/promo-top-bar.php';
+if ( file_exists( $aauto_promo_top_bar_file ) ) {
+    require_once $aauto_promo_top_bar_file;
+}
+
+// Course Cards shortcode
+$aauto_course_cards_file = get_stylesheet_directory() . '/inc/course-cards.php';
+if ( file_exists( $aauto_course_cards_file ) ) {
+    require_once $aauto_course_cards_file;
+}
