@@ -403,7 +403,7 @@ function aauto_promo_top_bar_shortcode( $atts ) {
   .crystal-full-bar .bar-timer-digits {
     font-size: 13px !important;
     font-weight: 800 !important;
-    color: #ffffff !important;
+    color: #f97316 !important;
     font-variant-numeric: tabular-nums !important;
   }
   @media (max-width: 1050px) {
