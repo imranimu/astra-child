@@ -263,3 +263,5 @@ $aauto_course_cards_file = get_stylesheet_directory() . '/inc/course-cards.php';
 if ( file_exists( $aauto_course_cards_file ) ) {
     require_once $aauto_course_cards_file;
 }
+
+require_once get_stylesheet_directory() . '/inc/lang-switch-btn.php';
